@@ -1,0 +1,20 @@
+# 编译产物：按 README 里的 csc 命令从源码重建
+*.exe
+*.obj
+*.pdb
+*.dll
+
+# 运行日志与配置（配置实际存放在 %APPDATA%\EdgePeek）
+*.log
+config.json
+config.json.bak
+config.json.corrupt
+config.json.tmp
+config.json.restore
+
+# 真实拖放测试用的临时文件夹
+dragtest/
+.sandbox/
+
+# 内部设计原型、参考图与设计过程文档
+/design/
